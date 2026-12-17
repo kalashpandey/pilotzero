@@ -13,7 +13,7 @@ node cli.mjs pilotzero < examples/pilotzero.json
 node test.mjs
 ```
 
-The included fictional example returns three steps and two distinct targets. For your own data, redirect a JSON object on stdin. The [example](examples/pilotzero.json) shows the required fields.
+The included fictional example returns three steps, two distinct targets and one three-second wait. For your own data, redirect a JSON object on stdin. The [example](examples/pilotzero.json) shows the required fields.
 
 ## Browser
 

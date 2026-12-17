@@ -6,7 +6,7 @@ Run `node cli.mjs pilotzero < examples/pilotzero.json` from this checkout. Send 
 |---|---|---|
 | `pilotzero` | `flow` | Counts of steps and distinct targets, e.g. `{"steps":3,"targets":2}` |
 
-**PilotZero.** Serialize a tour containing only `name` (1–60 characters) and `steps` (an array of 1–12 objects). Each step requires exactly `target`, `title` (1–64 characters) and `body` (1–240 characters). Use single-line text strings without control characters or bidirectional formatting controls. Lengths count Unicode code points after trimming. A target is a case-sensitive ID of 1–48 characters beginning with an ASCII letter, followed by ASCII letters, digits, underscores or hyphens. Omit the leading hash. Repeated targets count once. Validation cannot establish whether the page contains those IDs or whether the tour works in a browser.
+**PilotZero.** Serialize a tour containing only `name` (1–60 characters) and `steps` (an array of 1–12 objects). Each step requires `target`, `title` (1–64 characters) and `body` (1–240 characters). A step may also include `waitSeconds` as an integer from 0 to 10. Zero and omission check immediately. When any wait is positive, the result also reports `timedSteps` and `maxWaitSeconds` (largest per-step budget). Use single-line text strings without control characters or bidirectional formatting controls. Lengths count Unicode code points after trimming. A target is a case-sensitive ID of 1–48 characters beginning with an ASCII letter, followed by ASCII letters, digits, underscores or hyphens. Omit the leading hash. Repeated targets count once. Validation cannot establish whether the page contains those IDs or whether the tour works in a browser.
 
 Wrap a local browser export for the CLI.
 

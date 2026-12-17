@@ -9,7 +9,7 @@ function cli(value) {
 const result = cli(args)
 assert.equal(result.status,0)
 const actual = JSON.parse(result.stdout)
-assert.deepEqual(actual,{steps:3,targets:2})
+assert.deepEqual(actual,{steps:3,targets:2,timedSteps:1,maxWaitSeconds:3})
 const bad = cli({...args,extra:'SENSITIVE'})
 assert.equal(bad.status,1)
 assert(!bad.stderr.includes('SENSITIVE'))
